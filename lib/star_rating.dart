@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+// 测试下git是否连通
+
 class StarRating extends StatefulWidget {
   // const StarRating({super.key, this.rating, required this.maxRating, required this.unselectedImage, required this.selectedImage, required this.count, required this.size, required this.unselectedColor, required this.selectedColor});
 
